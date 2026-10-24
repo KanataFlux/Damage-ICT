@@ -1,0 +1,34 @@
+# Secrets and credentials (also inspect tracked files manually!)
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+id_rsa*
+id_ed25519*
+credentials.json
+secrets.json
+*token*.txt
+
+# Sessions, raw exports, local state: not team knowledge
+*.zip
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+.dsh/
+.hermes/
+
+# Generated files and caches
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+.pio/
+*.log
+.DS_Store
+Thumbs.db
